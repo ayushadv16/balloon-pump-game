@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #FFF9C4; /* Matches game background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+canvas {
+    display: block;
+}
+h1{
+    font-size: 24px;
+    font-weight: bold;
+    color: #6c2424;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding: 10px;
+}
